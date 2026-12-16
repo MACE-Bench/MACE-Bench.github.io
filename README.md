@@ -6,6 +6,8 @@ Memory-Augmented Crop-Disease Evaluation of Frozen Vision-Language Models.
 
 **Paper:** https://arxiv.org/abs/2611.28573
 
+**Venue:** Accepted as an oral at [The Second International Workshop on AI in Agriculture (Agri AI)](https://agriai-workshop.github.io/aaai2027), 2027
+
 MACE adds a caption memory to a frozen vision-language model. Each labeled reference image is described once as text, and the four most relevant labeled captions are retrieved for each test image.
 
 ## Results
