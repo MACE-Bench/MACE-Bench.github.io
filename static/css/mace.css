@@ -76,8 +76,42 @@ body { color: var(--ink); background: #fff; }
   content: ""; width: 7px; height: 7px; border-radius: 50%; background: #1f9d63;
   box-shadow: 0 0 0 3px rgba(31,157,99,.18);
 }
-.conf-logo { display: block; width: min(400px, 82%); margin: 0 auto 1.2rem; }
-.conf-logo img { display: block; width: 100%; height: auto; mix-blend-mode: multiply; }
+.badge-row { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-bottom: 1.3rem; }
+.pill {
+  display: inline-flex; align-items: center; gap: .45rem;
+  padding: .3rem .8rem; border-radius: 999px; background: #fff; border: 1px solid var(--line);
+  box-shadow: 0 1px 2px rgba(122,31,16,.06);
+  font-family: 'Google Sans', sans-serif; font-size: .86rem; color: var(--ink);
+}
+.pill a { color: inherit; }
+/* ---------- AAAI-27 acceptance banner ---------- */
+.aaai-banner {
+  display: inline-flex; align-items: center; gap: 1rem;
+  margin: 0 auto 1.1rem; padding: .7rem 1.2rem .7rem .9rem;
+  border-radius: 14px; text-align: left; color: #fff;
+  background: linear-gradient(110deg, #0b2a5b 0%, #123d82 60%, #1a56b0 100%);
+  box-shadow: 0 8px 22px rgba(11,42,91,.22);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.aaai-banner:hover { color: #fff; transform: translateY(-1px); box-shadow: 0 10px 26px rgba(11,42,91,.3); }
+.aaai-banner .aaai-mark { height: 58px; width: auto; flex: none; }
+.aaai-banner .aaai-text { display: flex; flex-direction: column; line-height: 1.25; }
+.aaai-banner .aaai-kicker {
+  font-family: 'Google Sans', sans-serif; font-size: .74rem; font-weight: 700;
+  letter-spacing: 1.4px; text-transform: uppercase; color: #9fe3bf;
+}
+.aaai-banner .aaai-venue { font-family: 'Google Sans', sans-serif; font-size: 1.12rem; font-weight: 700; }
+.aaai-banner .aaai-where { font-size: .84rem; color: rgba(255,255,255,.8); }
+.aaai-banner .aaai-word {
+  height: 30px; width: auto; flex: none;
+  padding-left: 1rem; border-left: 1px solid rgba(255,255,255,.3);
+}
+@media (max-width: 768px) {
+  .aaai-banner { gap: .7rem; padding: .6rem .9rem; }
+  .aaai-banner .aaai-mark { height: 46px; }
+  .aaai-banner .aaai-word { display: none; }
+  .aaai-banner .aaai-venue { font-size: 1rem; }
+}
 .mace-hero .publication-title {
   font-size: 2.45rem; line-height: 1.18; font-weight: 700; letter-spacing: -.3px;
   max-width: 860px; margin: 0 auto 1.1rem;
