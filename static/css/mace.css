@@ -76,7 +76,8 @@ body { color: var(--ink); background: #fff; }
   content: ""; width: 7px; height: 7px; border-radius: 50%; background: #1f9d63;
   box-shadow: 0 0 0 3px rgba(31,157,99,.18);
 }
-.hero-logo { width: min(520px, 88%); height: auto; margin: 0 auto .9rem; display: block; mix-blend-mode: multiply; }
+.conf-logo { display: block; width: min(400px, 82%); margin: 0 auto 1.2rem; }
+.conf-logo img { display: block; width: 100%; height: auto; mix-blend-mode: multiply; }
 .mace-hero .publication-title {
   font-size: 2.45rem; line-height: 1.18; font-weight: 700; letter-spacing: -.3px;
   max-width: 860px; margin: 0 auto 1.1rem;
